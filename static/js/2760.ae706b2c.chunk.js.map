@@ -1,0 +1,1 @@
+{"version":3,"file":"static/js/2760.ae706b2c.chunk.js","mappings":"gKAEA,MAEA,EAFaA,KAAMC,EAAAA,EAAAA,KAAAC,EAAAA,SAAA,CAAAC,SAAE,qB","sources":["views/default/Home.js"],"sourcesContent":["import React from 'react';\r\n\r\nconst Home = () => <>This is HomePage.</>;\r\n\r\nexport default Home;\r\n"],"names":["Home","_jsx","_Fragment","children"],"sourceRoot":""}

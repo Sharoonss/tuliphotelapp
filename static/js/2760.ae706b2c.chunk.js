@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkacorn_react=self.webpackChunkacorn_react||[]).push([[2760],{2760:(e,a,c)=>{c.r(a),c.d(a,{default:()=>s});c(65043);var r=c(70579);const s=()=>(0,r.jsx)(r.Fragment,{children:"This is HomePage."})}}]);
+//# sourceMappingURL=2760.ae706b2c.chunk.js.map
